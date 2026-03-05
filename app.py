@@ -590,12 +590,6 @@ with st.sidebar:
     <div class="sidebar-divider"></div>
     """, unsafe_allow_html=True)
 
-    st.markdown(
-        '<p style="color:#9ca3af;font-size:0.75rem;line-height:1.5;">'
-        '&#9888; <b>Disclaimer:</b> This tool is for educational purposes only '
-        'and should not replace professional medical advice or diagnosis.</p>',
-        unsafe_allow_html=True
-    )
 
 # ── Main Content ──
 col_left, col_right = st.columns([3, 2], gap="large")
